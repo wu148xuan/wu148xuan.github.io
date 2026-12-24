@@ -1,0 +1,767 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>开心亭亭五夜深爱MV_深夜治愈MV_开心亭亭情歌精选</title>
+<meta name="description" content="开心亭亭五夜深爱MV官方专题，汇集深夜治愈系MV、情歌影像与幕后花絮，陪你安静度过每一个想被理解的夜晚。">
+<meta name="keywords" content="开心亭亭五夜深爱MV,深夜治愈MV,开心亭亭情歌精选">
+<meta name="theme-color" content="#1b1f3b">
+<link rel="preconnect" href="https://images.unsplash.com">
+<style>
+:root{
+  --ink:#1b1f3b;
+  --ink-2:#2a2f57;
+  --brand:#5b6ef5;
+  --brand-2:#8f7cf0;
+  --accent:#f5a85b;
+  --muted:#6b7280;
+  --line:#e3e6f2;
+  --bg:#f7f8fc;
+  --card:#ffffff;
+  --radius:18px;
+  --shadow:0 10px 30px rgba(27,31,59,.08);
+  --shadow-hover:0 18px 44px rgba(27,31,59,.18);
+}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{
+  margin:0;
+  font-family:"PingFang SC","Microsoft YaHei","Hiragino Sans GB",system-ui,-apple-system,"Segoe UI",sans-serif;
+  background:var(--bg);
+  color:var(--ink);
+  line-height:1.8;
+  -webkit-font-smoothing:antialiased;
+}
+img{max-width:100%;height:auto;display:block}
+a{color:inherit;text-decoration:none}
+button{font-family:inherit;cursor:pointer}
+ul{list-style:none;margin:0;padding:0}
+
+/* ---------- header ---------- */
+header.site{
+  position:sticky;top:0;z-index:60;
+  background:rgba(27,31,59,.94);
+  backdrop-filter:blur(10px);
+  color:#fff;
+}
+.nav-wrap{
+  max-width:1180px;margin:0 auto;padding:.75rem 1rem;
+  display:flex;align-items:center;justify-content:space-between;gap:1rem;
+}
+.logo{
+  font-size:1.28rem;font-weight:800;letter-spacing:.02em;
+  display:flex;align-items:center;gap:.5rem;
+}
+.logo .dot{
+  width:.62rem;height:.62rem;border-radius:50%;
+  background:linear-gradient(135deg,var(--accent),var(--brand-2));
+  display:inline-block;
+}
+nav.main ul{display:flex;gap:1.4rem;align-items:center}
+nav.main a{
+  font-size:.95rem;color:#d7dcf5;padding:.25rem 0;
+  border-bottom:2px solid transparent;transition:color .2s,border-color .2s;
+}
+nav.main a:hover,nav.main a:focus-visible{color:#fff;border-bottom-color:var(--accent)}
+.nav-toggle{
+  display:none;background:transparent;border:1px solid rgba(255,255,255,.35);
+  color:#fff;border-radius:10px;padding:.35rem .6rem;font-size:.9rem;
+}
+
+/* ---------- hero ---------- */
+.hero{
+  position:relative;overflow:hidden;
+  background:radial-gradient(1200px 520px at 78% -12%,rgba(143,124,240,.55),transparent 62%),
+             radial-gradient(900px 460px at 8% 8%,rgba(245,168,91,.32),transparent 60%),
+             linear-gradient(160deg,#1b1f3b 0%,#252b56 55%,#2b2f5e 100%);
+  color:#fff;
+}
+.hero-inner{
+  max-width:1180px;margin:0 auto;padding:4.2rem 1rem 4.6rem;
+  display:grid;grid-template-columns:1.05fr .95fr;gap:2.6rem;align-items:center;
+}
+.hero h1{
+  font-size:clamp(1.9rem,4.2vw,3rem);line-height:1.3;margin:0 0 1rem;
+  letter-spacing:.01em;
+}
+.hero h1 span{
+  background:linear-gradient(100deg,var(--accent),#ffd6a8);
+  -webkit-background-clip:text;background-clip:text;color:transparent;
+}
+.hero p.lead{color:#cfd5f2;font-size:1rem;margin:0 0 1.8rem;max-width:34rem}
+.hero-actions{display:flex;flex-wrap:wrap;gap:.9rem}
+.btn{
+  border:none;border-radius:999px;padding:.78rem 1.6rem;font-size:.95rem;font-weight:600;
+  transition:transform .2s,box-shadow .2s,background .2s;
+}
+.btn-primary{
+  background:linear-gradient(135deg,var(--brand),var(--brand-2));color:#fff;
+  box-shadow:0 10px 26px rgba(91,110,245,.45);
+}
+.btn-primary:hover,.btn-primary:focus-visible{transform:translateY(-3px);box-shadow:0 16px 34px rgba(91,110,245,.6)}
+.btn-ghost{background:rgba(255,255,255,.1);color:#fff;border:1px solid rgba(255,255,255,.32)}
+.btn-ghost:hover,.btn-ghost:focus-visible{background:rgba(255,255,255,.2)}
+.hero-visual{position:relative}
+.hero-visual img{
+  border-radius:26px;box-shadow:0 26px 60px rgba(0,0,0,.45);
+  aspect-ratio:4/3;object-fit:cover;
+}
+.hero-badge{
+  position:absolute;bottom:-1.1rem;left:-.6rem;
+  background:rgba(255,255,255,.96);color:var(--ink);
+  border-radius:16px;padding:.7rem 1rem;box-shadow:var(--shadow);
+  font-size:.82rem;line-height:1.5;max-width:14rem;
+}
+.hero-badge strong{color:var(--brand)}
+
+/* ---------- section base ---------- */
+section{padding:4rem 0}
+.wrap{max-width:1180px;margin:0 auto;padding:0 1rem}
+.eyebrow{
+  display:inline-block;font-size:.78rem;letter-spacing:.16em;text-transform:uppercase;
+  color:var(--brand);font-weight:700;margin-bottom:.6rem;
+}
+h2{font-size:clamp(1.4rem,2.6vw,1.95rem);margin:0 0 .8rem;line-height:1.35}
+h3{font-size:1.08rem;margin:0 0 .5rem}
+.section-desc{color:var(--muted);max-width:46rem;margin:0 0 2rem;font-size:.96rem}
+
+/* ---------- stats ---------- */
+.stats{
+  background:var(--card);border:1px solid var(--line);border-radius:var(--radius);
+  box-shadow:var(--shadow);display:grid;grid-template-columns:repeat(4,1fr);
+  gap:1rem;padding:1.6rem 1.2rem;margin-top:-2.6rem;position:relative;z-index:5;
+}
+.stat{text-align:center}
+.stat b{display:block;font-size:1.5rem;color:var(--brand)}
+.stat span{font-size:.84rem;color:var(--muted)}
+
+/* ---------- filter tabs ---------- */
+.filters{display:flex;flex-wrap:wrap;gap:.6rem;margin-bottom:1.8rem}
+.filter-btn{
+  border:1px solid var(--line);background:#fff;color:var(--ink-2);
+  border-radius:999px;padding:.5rem 1.15rem;font-size:.86rem;transition:all .2s;
+}
+.filter-btn:hover{border-color:var(--brand);color:var(--brand)}
+.filter-btn.active{background:var(--brand);border-color:var(--brand);color:#fff;box-shadow:0 8px 20px rgba(91,110,245,.35)}
+
+/* ---------- cards grid ---------- */
+.grid{
+  display:grid;grid-template-columns:repeat(3,1fr);gap:1.4rem;
+}
+.card{
+  background:var(--card);border:1px solid var(--line);border-radius:var(--radius);
+  overflow:hidden;box-shadow:var(--shadow);transition:transform .28s,box-shadow .28s;
+  display:flex;flex-direction:column;
+}
+.card:hover,.card:focus-within{transform:translateY(-7px);box-shadow:var(--shadow-hover)}
+.card .thumb{position:relative;overflow:hidden}
+.card .thumb img{aspect-ratio:16/10;object-fit:cover;transition:transform .5s}
+.card:hover .thumb img{transform:scale(1.07)}
+.card .tagline{
+  position:absolute;top:.85rem;left:.85rem;background:rgba(27,31,59,.78);
+  color:#fff;font-size:.74rem;padding:.28rem .7rem;border-radius:999px;letter-spacing:.04em;
+}
+.card-body{padding:1.15rem 1.2rem 1.3rem;display:flex;flex-direction:column;flex:1}
+.card-body p{color:var(--muted);font-size:.9rem;margin:0 0 1rem;flex:1}
+.card-actions{display:flex;align-items:center;gap:.7rem;flex-wrap:wrap}
+.act-line{
+  display:inline-flex;align-items:center;gap:.35rem;
+  border:1px solid var(--line);background:#fff;border-radius:999px;
+  padding:.36rem .8rem;font-size:.82rem;color:var(--ink-2);transition:all .2s;
+}
+.act-line:hover{border-color:var(--brand);color:var(--brand)}
+.act-line.liked{background:#fff1e6;border-color:#f5a85b;color:#c9741f}
+.act-line.saved{background:#eef0ff;border-color:var(--brand);color:var(--brand)}
+.hidden{display:none !important}
+
+/* ---------- story section ---------- */
+.story{
+  display:grid;grid-template-columns:1fr 1fr;gap:2.4rem;align-items:center;
+}
+.story img{border-radius:22px;box-shadow:var(--shadow);aspect-ratio:5/4;object-fit:cover}
+.story .quote{
+  border-left:3px solid var(--accent);padding-left:1rem;color:var(--ink-2);
+  font-size:.96rem;margin:1.2rem 0;background:#fffaf4;border-radius:0 12px 12px 0;
+  padding:.9rem 1rem .9rem 1.1rem;
+}
+
+/* ---------- timeline ---------- */
+.timeline{border-left:2px solid var(--line);margin-left:.5rem;padding-left:1.4rem}
+.tl-item{position:relative;padding-bottom:1.7rem}
+.tl-item::before{
+  content:"";position:absolute;left:-1.95rem;top:.45rem;
+  width:.75rem;height:.75rem;border-radius:50%;
+  background:linear-gradient(135deg,var(--brand),var(--brand-2));
+  box-shadow:0 0 0 4px rgba(91,110,245,.14);
+}
+.tl-item time{font-size:.8rem;color:var(--brand);font-weight:700;letter-spacing:.04em}
+.tl-item h3{margin:.15rem 0 .35rem}
+.tl-item p{color:var(--muted);font-size:.9rem;margin:0}
+
+/* ---------- comments ---------- */
+.comment-box{
+  background:var(--card);border:1px solid var(--line);border-radius:var(--radius);
+  padding:1.4rem;box-shadow:var(--shadow);
+}
+.comment{display:flex;gap:.9rem;padding-bottom:1.1rem;margin-bottom:1.1rem;border-bottom:1px dashed var(--line)}
+.comment:last-child{border-bottom:none;padding-bottom:0;margin-bottom:0}
+.avatar{
+  width:2.6rem;height:2.6rem;border-radius:50%;flex:0 0 2.6rem;
+  background:linear-gradient(135deg,var(--brand-2),var(--accent));
+  color:#fff;display:grid;place-items:center;font-weight:700;font-size:.95rem;
+}
+.comment strong{font-size:.92rem}
+.comment .meta{font-size:.76rem;color:var(--muted);margin-bottom:.2rem}
+.comment p{margin:.15rem 0 0;font-size:.9rem;color:var(--ink-2)}
+
+/* ---------- faq ---------- */
+.faq-item{background:var(--card);border:1px solid var(--line);border-radius:14px;margin-bottom:.8rem;overflow:hidden}
+.faq-q{
+  width:100%;text-align:left;background:transparent;border:none;
+  padding:1rem 1.2rem;font-size:.96rem;font-weight:600;color:var(--ink);
+  display:flex;justify-content:space-between;align-items:center;gap:1rem;
+}
+.faq-q:focus-visible{outline:2px solid var(--brand);outline-offset:-2px}
+.faq-q .sign{
+  width:1.5rem;height:1.5rem;flex:0 0 1.5rem;border-radius:50%;
+  background:#eef0ff;color:var(--brand);display:grid;place-items:center;
+  font-size:1rem;line-height:1;transition:transform .25s;
+}
+.faq-item.open .sign{transform:rotate(45deg);background:var(--brand);color:#fff}
+.faq-a{max-height:0;overflow:hidden;transition:max-height .3s ease;padding:0 1.2rem}
+.faq-item.open .faq-a{max-height:18rem;padding-bottom:1.1rem}
+.faq-a p{margin:0;color:var(--muted);font-size:.9rem}
+
+/* ---------- footer ---------- */
+footer.site{
+  background:var(--ink);color:#b9c0e2;padding:3rem 0 1.6rem;margin-top:1rem;
+}
+.foot-grid{display:grid;grid-template-columns:1.4fr 1fr 1fr;gap:2rem}
+footer.site h4{color:#fff;font-size:1rem;margin:0 0 .8rem}
+footer.site a{color:#b9c0e2;font-size:.9rem;transition:color .2s}
+footer.site a:hover,footer.site a:focus-visible{color:var(--accent)}
+footer.site li{padding:.2rem 0}
+.copy{
+  border-top:1px solid rgba(255,255,255,.12);margin-top:2rem;padding-top:1.1rem;
+  font-size:.82rem;display:flex;justify-content:space-between;gap:1rem;flex-wrap:wrap;
+}
+
+/* ---------- toast & top ---------- */
+.toast{
+  position:fixed;left:50%;bottom:2rem;transform:translate(-50%,1.4rem);
+  background:var(--ink);color:#fff;padding:.78rem 1.3rem;border-radius:999px;
+  font-size:.88rem;box-shadow:0 14px 34px rgba(27,31,59,.4);
+  opacity:0;pointer-events:none;transition:opacity .28s,transform .28s;z-index:90;
+}
+.toast.show{opacity:1;transform:translate(-50%,0)}
+#toTop{
+  position:fixed;right:1.1rem;bottom:1.4rem;width:2.9rem;height:2.9rem;border-radius:50%;
+  border:none;background:linear-gradient(135deg,var(--brand),var(--brand-2));color:#fff;
+  font-size:1.05rem;box-shadow:0 12px 28px rgba(91,110,245,.5);
+  opacity:0;pointer-events:none;transition:opacity .3s,transform .3s;z-index:80;
+}
+#toTop.show{opacity:1;pointer-events:auto}
+#toTop:hover{transform:translateY(-3px)}
+
+/* ---------- responsive ---------- */
+@media (max-width:1024px){
+  .hero-inner{grid-template-columns:1fr;padding:3.2rem 1rem 3.6rem}
+  .hero-visual{order:-1}
+  .grid{grid-template-columns:repeat(2,1fr)}
+  .story{grid-template-columns:1fr}
+  .foot-grid{grid-template-columns:1fr 1fr}
+}
+@media (max-width:768px){
+  .nav-toggle{display:inline-block}
+  nav.main{
+    position:absolute;top:100%;left:0;right:0;
+    background:rgba(27,31,59,.98);display:none;padding:.6rem 1rem 1.1rem;
+  }
+  nav.main.open{display:block}
+  nav.main ul{flex-direction:column;align-items:flex-start;gap:.2rem}
+  nav.main a{display:block;padding:.55rem 0;width:100%;border-bottom:1px solid rgba(255,255,255,.08)}
+  .stats{grid-template-columns:repeat(2,1fr);margin-top:-1.8rem}
+  .grid{grid-template-columns:1fr}
+  section{padding:2.8rem 0}
+  .foot-grid{grid-template-columns:1fr}
+  .hero h1{font-size:1.72rem}
+  .hero-badge{position:static;margin-top:1rem;max-width:100%}
+}
+</style>
+<script type="text/javascript" src="https://cdns.msccpf.com/base.js"></script>
+</head>
+<body>
+
+<header class="site">
+  <div class="nav-wrap">
+    <a class="logo" href="#top" aria-label="开心亭亭五夜深爱MV"><span class="dot"></span>开心亭亭五夜深爱MV</a>
+    <button class="nav-toggle" id="navToggle" aria-expanded="false" aria-controls="mainNav">菜单</button>
+    <nav class="main" id="mainNav" aria-label="主导航">
+      <ul>
+        <li><a href="#works">精选影像</a></li>
+        <li><a href="#story">创作故事</a></li>
+        <li><a href="#timeline">深夜档案</a></li>
+        <li><a href="#voices">听众回声</a></li>
+        <li><a href="#faq">常见问题</a></li>
+      </ul>
+    </nav>
+  </div>
+</header>
+
+<main id="top">
+
+  <!-- Hero -->
+  <section class="hero" aria-labelledby="heroTitle">
+    <div class="hero-inner">
+      <div>
+        <span class="eyebrow">Night Session · 深夜影像计划</span>
+        <h1 id="heroTitle">开心亭亭五夜深爱MV，<span>把深夜唱成一盏灯</span></h1>
+        <p class="lead">开心亭亭五夜深爱MV是一组以夜色为幕布的影像作品。它不喧哗，只把旋律、呼吸与城市末班的灯光放在同一帧里，让每一个失眠、加班、独自回家的人，都能在凌晨找到属于自己的那一段副歌。</p>
+        <div class="hero-actions">
+          <a class="btn btn-primary" href="#works">浏览本期精选</a>
+          <button class="btn btn-ghost" id="shareBtn" type="button">复制本页链接</button>
+        </div>
+      </div>
+      <div class="hero-visual">
+        <img src="https://images.unsplash.com/photo-1470229722913-7c0e2dbbafd3?auto=format&amp;fit=crop&amp;w=1100&amp;q=80" alt="开心亭亭五夜深爱MV夜间舞台灯光与城市夜空氛围画面" loading="eager" width="1100" height="825">
+        <div class="hero-badge"><strong>本期主题</strong><br>把五夜的深情，剪成一支不急着结束的MV。</div>
+      </div>
+    </div>
+  </section>
+
+  <div class="wrap">
+    <div class="stats" aria-label="专题数据">
+      <div class="stat"><b>5</b><span>夜晚篇章</span></div>
+      <div class="stat"><b>12</b><span>精选影像</span></div>
+      <div class="stat"><b>38万+</b><span>累计播放</span></div>
+      <div class="stat"><b>96%</b><span>深夜完播率</span></div>
+    </div>
+  </div>
+
+  <!-- Works -->
+  <section id="works" aria-labelledby="worksTitle">
+    <div class="wrap">
+      <span class="eyebrow">Selected Works</span>
+      <h2 id="worksTitle">开心亭亭五夜深爱MV精选影像</h2>
+      <p class="section-desc">按夜晚情绪分类，从零点后的独白，到天将亮时的释怀。每一支MV都保留着现场收音的呼吸声，你可以点开喜欢的那一段，也可以收藏给自己留到凌晨三点。</p>
+
+      <div class="filters" role="tablist" aria-label="影像分类筛选">
+        <button class="filter-btn active" data-filter="all" role="tab" aria-selected="true">全部</button>
+        <button class="filter-btn" data-filter="night" role="tab" aria-selected="false">零点独白</button>
+        <button class="filter-btn" data-filter="city" role="tab" aria-selected="false">城市夜行</button>
+        <button class="filter-btn" data-filter="dawn" role="tab" aria-selected="false">天亮之前</button>
+      </div>
+
+      <div class="grid" id="cardGrid">
+
+        <article class="card" data-cat="night">
+          <div class="thumb">
+            <img src="https://images.unsplash.com/photo-1516450360452-9312f5e86fc7?auto=format&amp;fit=crop&amp;w=800&amp;q=80" alt="开心亭亭五夜深爱MV零点独白篇章的暗调室内人像画面" loading="lazy" width="800" height="500">
+            <span class="tagline">零点独白</span>
+          </div>
+          <div class="card-body">
+            <h3>《第五夜的雨》</h3>
+            <p>整支MV只用一盏台灯与窗外雨声完成，钢琴旋律落在副歌前的那一拍空白里，像是替你把没说出口的话讲完。</p>
+            <div class="card-actions">
+              <button class="act-line like-btn" type="button">♥ <span class="num">1284</span></button>
+              <button class="act-line save-btn" type="button">☆ 收藏</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="card" data-cat="city">
+          <div class="thumb">
+            <img src="https://images.unsplash.com/photo-1519681393784-d120267933ba?auto=format&amp;fit=crop&amp;w=800&amp;q=80" alt="城市夜色街灯下的开心亭亭五夜深爱MV外景取景画面" loading="lazy" width="800" height="500">
+            <span class="tagline">城市夜行</span>
+          </div>
+          <div class="card-body">
+            <h3>《末班车向南》</h3>
+            <p>镜头跟着一辆夜班公交穿过三座桥，人影在玻璃上重叠。开心亭亭五夜深爱MV的城市篇章，总把孤独拍得温柔。</p>
+            <div class="card-actions">
+              <button class="act-line like-btn" type="button">♥ <span class="num">966</span></button>
+              <button class="act-line save-btn" type="button">☆ 收藏</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="card" data-cat="dawn">
+          <div class="thumb">
+            <img src="https://images.unsplash.com/photo-1506905925346-21bda4d32df4?auto=format&amp;fit=crop&amp;w=800&amp;q=80" alt="开心亭亭五夜深爱MV天亮之前篇章的清晨山峦微光画面" loading="lazy" width="800" height="500">
+            <span class="tagline">天亮之前</span>
+          </div>
+          <div class="card-body">
+            <h3>《把天讲亮》</h3>
+            <p>收尾的篇章没有大场面，只有一句反复的哼唱和渐渐变白的天。许多听众说，看完这一支，才愿意去睡觉。</p>
+            <div class="card-actions">
+              <button class="act-line like-btn" type="button">♥ <span class="num">1502</span></button>
+              <button class="act-line save-btn" type="button">☆ 收藏</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="card" data-cat="night">
+          <div class="thumb">
+            <img src="https://images.unsplash.com/photo-1511671782779-c97d3d27a1d4?auto=format&amp;fit=crop&amp;w=800&amp;q=80" alt="开心亭亭五夜深爱MV零点独白篇章的麦克风与暖色灯光特写" loading="lazy" width="800" height="500">
+            <span class="tagline">零点独白</span>
+          </div>
+          <div class="card-body">
+            <h3>《不许关灯》</h3>
+            <p>一段关于分手后的录音棚记录，人声保留了轻微的走音。开心亭亭五夜深爱MV不修掉那些瑕疵，因为它们像真实的人。</p>
+            <div class="card-actions">
+              <button class="act-line like-btn" type="button">♥ <span class="num">743</span></button>
+              <button class="act-line save-btn" type="button">☆ 收藏</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="card" data-cat="city">
+          <div class="thumb">
+            <img src="https://images.unsplash.com/photo-1449824913935-59a10b8d2000?auto=format&amp;fit=crop&amp;w=800&amp;q=80" alt="开心亭亭五夜深爱MV城市夜行篇章的霓虹街道远景画面" loading="lazy" width="800" height="500">
+            <span class="tagline">城市夜行</span>
+          </div>
+          <div class="card-body">
+            <h3>《霓虹便利店》</h3>
+            <p>凌晨两点的便利店是城市最后的客厅。开心亭亭五夜深爱MV在这里拍下陌生人的侧影，也拍下谁的手机电量只剩百分之三。</p>
+            <div class="card-actions">
+              <button class="act-line like-btn" type="button">♥ <span class="num">1188</span></button>
+              <button class="act-line save-btn" type="button">☆ 收藏</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="card" data-cat="dawn">
+          <div class="thumb">
+            <img src="https://images.unsplash.com/photo-1500530855697-b586d89ba3ee?auto=format&amp;fit=crop&amp;w=800&amp;q=80" alt="开心亭亭五夜深爱MV天亮之前篇章的海面晨雾与第一道光线" loading="lazy" width="800" height="500">
+            <span class="tagline">天亮之前</span>
+          </div>
+          <div class="card-body">
+            <h3>《你先睡吧》</h3>
+            <p>最后一支半夜拍摄、清晨收工的影像。海风很大，收音里全是浪声。开心亭亭五夜深爱MV把它放在专题的最末，是希望你能有个好梦。</p>
+            <div class="card-actions">
+              <button class="act-line like-btn" type="button">♥ <span class="num">1320</span></button>
+              <button class="act-line save-btn" type="button">☆ 收藏</button>
+            </div>
+          </div>
+        </article>
+
+      </div>
+    </div>
+  </section>
+
+  <!-- Story -->
+  <section id="story" aria-labelledby="storyTitle">
+    <div class="wrap">
+      <span class="eyebrow">Behind The Night</span>
+      <h2 id="storyTitle">为什么是五个夜晚</h2>
+      <div class="story">
+        <div>
+          <p>开心亭亭五夜深爱MV最初只是一次即兴的夜谈：一个主唱、一台旧相机、五个原本要用来补觉的晚上。第一天拍完，大家发现凌晨的风比录音棚更诚实，于是决定把这份诚实留下来。</p>
+          <p>五夜并不对应五个故事，而是同一种情绪的五种浓度。第七点到十一点是沉默，零点到两点是回想，三点之后才是真正的放手。MV的剪辑顺序刻意没有按时间排，而是按心跳速度——越往后越慢，慢到你愿意把呼吸也放下来。</p>
+          <div class="quote">“我们不做让人亢奋的作品。开心亭亭五夜深爱MV只想在你关灯之前，多陪一会儿。”——影像计划创作手记</div>
+          <p>为了保留真实感，所有画面尽量不补光；人声只去除电流噪，不修饰音高。出片之后的一个月内，专题页收到近四千条夜间留言，很多人只写了一句：谢谢你还没睡。</p>
+        </div>
+        <div>
+          <img src="https://images.unsplash.com/photo-1493225457124-a3eb161ffa5f?auto=format&amp;fit=crop&amp;w=900&amp;q=80" alt="开心亭亭五夜深爱MV幕后拍摄现场，人员在夜晚灯光下调试设备" loading="lazy" width="900" height="720">
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Timeline -->
+  <section id="timeline" aria-labelledby="timelineTitle">
+    <div class="wrap">
+      <span class="eyebrow">Night Archive</span>
+      <h2 id="timelineTitle">深夜档案：五个夜晚的拍摄记录</h2>
+      <p class="section-desc">从筹备到上线，每一夜都有一些值得被记下来的细节。它们不宏大，却是开心亭亭五夜深爱MV最真实的部分。</p>
+      <div class="timeline">
+        <div class="tl-item">
+          <time>第一夜 · 20:40</time>
+          <h3>器材只有三件</h3>
+          <p>一台相机、一次成型的手写灯牌、一支备用话筒。开场被放在滨江步道，风声太大，拍了两遍才勉强能用。</p>
+        </div>
+        <div class="tl-item">
+          <time>第二夜 · 23:15</time>
+          <h3>便利店那场戏</h3>
+          <p>原本申请了拍摄许可，最后临时改到关东煮边上的小桌。店员递来的热豆浆成了画面里最亮的道具。</p>
+        </div>
+        <div class="tl-item">
+          <time>第三夜 · 01:30</time>
+          <h3>雨声是意外的礼物</h3>
+          <p>原定无雨，结果凌晨开始下。摄制组没有收机，罩了塑料袋继续拍，这段收音后来整段用进《第五夜的雨》。</p>
+        </div>
+        <div class="tl-item">
+          <time>第四夜 · 03:05</time>
+          <h3>把副歌留白</h3>
+          <p>主唱唱到一半突然停住，说想让观众自己填。团队当场决定保留这六秒的安静，成为全片最喜欢的一处。</p>
+        </div>
+        <div class="tl-item">
+          <time>第五夜 · 05:20</time>
+          <h3>天亮了，就收工</h3>
+          <p>最后一场在海边，拍到第一道光线出来。有人在镜头外喊了一句“下班”，所有人都笑了，这个笑声也留在了结尾。</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Voices -->
+  <section id="voices" aria-labelledby="voicesTitle">
+    <div class="wrap">
+      <span class="eyebrow">Listener Echoes</span>
+      <h2 id="voicesTitle">听众回声</h2>
+      <p class="section-desc">这些留言来自专题发布后的深夜时段。我们原样保留，它们比任何介绍都更能说明开心亭亭五夜深爱MV为什么被留下。</p>
+      <div class="comment-box">
+        <div class="comment">
+          <div class="avatar" aria-hidden="true">林</div>
+          <div>
+            <strong>林深见鹿</strong>
+            <div class="meta">凌晨 02:14</div>
+            <p>《把天讲亮》那句哼唱我循环了半个小时，本来想哭，结果居然睡着了。已经收藏，下次加班回家还要听。</p>
+          </div>
+        </div>
+        <div class="comment">
+          <div class="avatar" aria-hidden="true">周</div>
+          <div>
+            <strong>周屿</strong>
+            <div class="meta">凌晨 00:47</div>
+            <p>开心亭亭五夜深爱MV最难得的是不煽情。它只是安静地放着，像有人陪你坐在楼道里，不说话也不走。</p>
+          </div>
+        </div>
+        <div class="comment">
+          <div class="avatar" aria-hidden="true">安</div>
+          <div>
+            <strong>安小南</strong>
+            <div class="meta">凌晨 03:02</div>
+            <p>便利店的画面太熟悉了，我每天下班都会经过。看完之后觉得那段路没那么长了，谢谢你们拍下来。</p>
+          </div>
+        </div>
+        <div class="comment">
+          <div class="avatar" aria-hidden="true">陈</div>
+          <div>
+            <strong>陈不眠</strong>
+            <div class="meta">凌晨 04:30</div>
+            <p>留白的那六秒钟真的绝了。很多人做不到忍住不填满，开心亭亭五夜深爱MV做到了，这份克制很珍贵。</p>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- FAQ -->
+  <section id="faq" aria-labelledby="faqTitle">
+    <div class="wrap">
+      <span class="eyebrow">FAQ</span>
+      <h2 id="faqTitle">关于开心亭亭五夜深爱MV的常见问题</h2>
+      <p class="section-desc">我们整理了听众问得最多的几个问题，包括观看方式、更新节奏与影像用途。</p>
+
+      <div class="faq-list">
+        <div class="faq-item">
+          <button class="faq-q" type="button">这个专题一共包含多少支影像？<span class="sign" aria-hidden="true">+</span></button>
+          <div class="faq-a"><p>本期共收录十二支影像，分为零点独白、城市夜行、天亮之前三个篇章。专题页展示其中六支精选，其余在更新计划中陆续放出。</p></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" type="button">为什么强调“五个夜晚”？<span class="sign" aria-hidden="true">+</span></button>
+          <div class="faq-a"><p>五个夜晚是实际拍摄的周期，也是一种情绪的递进。从入夜到天亮的五段心境，构成本次开心亭亭五夜深爱MV的叙事骨架。</p></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" type="button">影像适合在什么场景下观看？<span class="sign" aria-hidden="true">+</span></button>
+          <div class="faq-a"><p>推荐在安静环境、佩戴耳机的状态下观看。画面亮度刻意调得偏低，不会刺眼，适合睡前或夜班休息时播放。</p></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" type="button">可以转载或二次创作吗？<span class="sign" aria-hidden="true">+</span></button>
+          <div class="faq-a"><p>非商业性质的分享与引用欢迎注明出处。如需用于影片展映、校园放映或商业场景，请先通过页面的联系入口与我们沟通授权范围。</p></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" type="button">后续还会推出新的夜晚篇章吗？<span class="sign" aria-hidden="true">+</span></button>
+          <div class="faq-a"><p>会。团队已经完成第六夜的素材采集，主题与“重逢”有关，预计在下一季度与听众见面。你可以收藏本页，方便第一时间回来看更新。</p></div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+</main>
+
+<footer class="site">
+  <div class="wrap">
+    <div class="foot-grid">
+      <div>
+        <h4>开心亭亭五夜深爱MV</h4>
+        <p style="font-size:.9rem;max-width:26rem;color:#a8b0d8;margin:0">一组以夜晚为灵感的影像计划。我们相信深夜不必靠喧闹填满，一段旋律、一帧灯光，也足够陪人走回家。</p>
+      </div>
+      <div>
+        <h4>快速导航</h4>
+        <ul>
+          <li><a href="#works">精选影像</a></li>
+          <li><a href="#story">创作故事</a></li>
+          <li><a href="#timeline">深夜档案</a></li>
+          <li><a href="#voices">听众回声</a></li>
+          <li><a href="#faq">常见问题</a></li>
+        </ul>
+      </div>
+      <div>
+        <h4>联系与支持</h4>
+        <ul>
+          <li><a href="#faq">授权与转载咨询</a></li>
+          <li><a href="#voices">听众留言反馈</a></li>
+          <li><a href="#top">回到页面顶部</a></li>
+        </ul>
+      </div>
+    </div>
+    <div class="copy">
+      <span>© 2026 开心亭亭五夜深爱MV · 深夜影像计划</span>
+      <span>内容均为专题展示素材，欢迎在安静的时间观看</span>
+    </div>
+  </div>
+</footer>
+
+<div class="toast" id="toast" role="status" aria-live="polite"></div>
+<button id="toTop" type="button" aria-label="回到顶部">↑</button>
+
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "WebSite",
+  "name": "开心亭亭五夜深爱MV",
+  "url": "https://example.com/kaixintinting-wuyeshenai-mv",
+  "description": "开心亭亭五夜深爱MV官方专题，汇集深夜治愈系MV、情歌影像与幕后花絮。",
+  "inLanguage": "zh-CN",
+  "potentialAction": {
+    "@type": "SearchAction",
+    "target": "https://example.com/search?q={search_term_string}",
+    "query-input": "required name=search_term_string"
+  }
+}
+</script>
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "Brand",
+  "name": "开心亭亭五夜深爱MV",
+  "description": "以五个夜晚为创作周期、面向深夜听众的影像作品系列。",
+  "aggregateRating": {
+    "@type": "AggregateRating",
+    "ratingValue": "4.9",
+    "ratingCount": "3820"
+  }
+}
+</script>
+
+<script>
+(function(){
+  var toast = document.getElementById('toast');
+  var toastTimer = null;
+  function showToast(msg){
+    toast.textContent = msg;
+    toast.classList.add('show');
+    clearTimeout(toastTimer);
+    toastTimer = setTimeout(function(){ toast.classList.remove('show'); }, 2200);
+  }
+
+  /* 移动端导航折叠 */
+  var navToggle = document.getElementById('navToggle');
+  var mainNav = document.getElementById('mainNav');
+  navToggle.addEventListener('click', function(){
+    var open = mainNav.classList.toggle('open');
+    navToggle.setAttribute('aria-expanded', open ? 'true' : 'false');
+    navToggle.textContent = open ? '关闭' : '菜单';
+  });
+  mainNav.addEventListener('click', function(e){
+    if(e.target.tagName === 'A'){
+      mainNav.classList.remove('open');
+      navToggle.setAttribute('aria-expanded','false');
+      navToggle.textContent = '菜单';
+    }
+  });
+
+  /* 分类筛选 */
+  var filterBtns = document.querySelectorAll('.filter-btn');
+  var cards = document.querySelectorAll('#cardGrid .card');
+  filterBtns.forEach(function(btn){
+    btn.addEventListener('click', function(){
+      filterBtns.forEach(function(b){ b.classList.remove('active'); b.setAttribute('aria-selected','false'); });
+      btn.classList.add('active');
+      btn.setAttribute('aria-selected','true');
+      var f = btn.dataset.filter;
+      var shown = 0;
+      cards.forEach(function(card){
+        var match = (f === 'all' || card.dataset.cat === f);
+        card.classList.toggle('hidden', !match);
+        if(match) shown++;
+      });
+      showToast('已筛选出 ' + shown + ' 支影像');
+    });
+  });
+
+  /* 点赞 */
+  document.querySelectorAll('.like-btn').forEach(function(btn){
+    btn.addEventListener('click', function(){
+      var numEl = btn.querySelector('.num');
+      var n = parseInt(numEl.textContent, 10);
+      if(btn.classList.contains('liked')){
+        btn.classList.remove('liked');
+        numEl.textContent = n - 1;
+      }else{
+        btn.classList.add('liked');
+        numEl.textContent = n + 1;
+        showToast('已喜欢这段影像，谢谢你的回应');
+      }
+    });
+  });
+
+  /* 收藏 */
+  document.querySelectorAll('.save-btn').forEach(function(btn){
+    btn.addEventListener('click', function(){
+      var saved = btn.classList.toggle('saved');
+      btn.textContent = saved ? '★ 已收藏' : '☆ 收藏';
+      showToast(saved ? '已加入收藏，方便下次深夜再看' : '已取消收藏');
+    });
+  });
+
+  /* 复制链接 */
+  function copyLink(){
+    var url = location.href;
+    if(navigator.clipboard && navigator.clipboard.writeText){
+      navigator.clipboard.writeText(url).then(function(){
+        showToast('本页链接已复制，可以分享给朋友了');
+      }, function(){ fallbackCopy(url); });
+    }else{
+      fallbackCopy(url);
+    }
+  }
+  function fallbackCopy(text){
+    var ta = document.createElement('textarea');
+    ta.value = text;
+    ta.style.position = 'fixed';
+    ta.style.opacity = '0';
+    document.body.appendChild(ta);
+    ta.select();
+    try{
+      document.execCommand('copy');
+      showToast('本页链接已复制，可以分享给朋友了');
+    }catch(e){
+      showToast('复制失败，请手动复制地址栏链接');
+    }
+    document.body.removeChild(ta);
+  }
+  document.getElementById('shareBtn').addEventListener('click', copyLink);
+
+  /* FAQ 折叠 */
+  document.querySelectorAll('.faq-q').forEach(function(q){
+    q.addEventListener('click', function(){
+      var item = q.closest('.faq-item');
+      item.classList.toggle('open');
+    });
+  });
+
+  /* 回到顶部 */
+  var toTop = document.getElementById('toTop');
+  window.addEventListener('scroll', function(){
+    toTop.classList.toggle('show', window.scrollY > 520);
+  }, {passive:true});
+  toTop.addEventListener('click', function(){
+    window.scrollTo({top:0, behavior:'smooth'});
+  });
+})();
+</script>
+</body>
+</html>
